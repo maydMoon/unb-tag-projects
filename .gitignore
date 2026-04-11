@@ -1,0 +1,6 @@
+﻿Lib/
+Scripts/
+pyvenv.cfg
+.ipynb_checkpoints/
+*.gz
+*.txt
