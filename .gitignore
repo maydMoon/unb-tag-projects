@@ -1,6 +1,20 @@
-﻿Lib/
+﻿# Ambiente Virtual (Essencial ignorar)
+Lib/
 Scripts/
 pyvenv.cfg
-.ipynb_checkpoints/
+Include/
+share/
+
+# Datasets e arquivos pesados
 *.gz
 *.txt
+facebook_combined.txt
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDEs
+.vscode/
+.idea/
