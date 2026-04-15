@@ -7,8 +7,7 @@ share/
 
 # Datasets e arquivos pesados
 *.gz
-*.txt
-facebook_combined.txt
+
 
 # Python cache
 __pycache__/
